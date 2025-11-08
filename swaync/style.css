@@ -1,0 +1,26 @@
+/* === Estilo para swaync con fondo oscuro y blur desde Hyprland === */
+
+/*window.notification-popups {
+    background: rgba(15, 15, 20, 0.65); 
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+}*/
+
+.notification {
+    background: rgba(15,15,20,0.8);
+    color: #f5f5f5;
+    font-size: 1rem;
+    padding: 10px 16px;
+    border-radius: 12px;
+}
+
+.notification-title {
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.notification-body {
+    color: #dddddd;
+}
+

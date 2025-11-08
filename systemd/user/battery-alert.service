@@ -1,0 +1,12 @@
+[Unit]
+Description=Battery level notification service
+After=graphical-session.target
+
+[Service]
+ExecStart=/home/xsmila/.config/hypr/scripts/battery.sh
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target
+

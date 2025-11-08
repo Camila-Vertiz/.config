@@ -1,0 +1,12 @@
+# Excluir navegadores, IDEs y apps multimedia
+BraveSoftware/
+chromium/
+Code/
+mozilla/
+spotify/
+.vscode/
+# Archivos temporales y caches comunes
+*/cache/
+*.log
+*.bak
+*.tmp
